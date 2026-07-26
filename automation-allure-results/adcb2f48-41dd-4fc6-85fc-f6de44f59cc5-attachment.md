@@ -1,0 +1,1356 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: otherTests\sliders.spec.js >> test sliders
+- Location: tests\otherTests\sliders.spec.js:4:5
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByText('Horizontal Slider page for Automation Testing Practice')
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 5000ms
+  - waiting for getByText('Horizontal Slider page for Automation Testing Practice')
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - paragraph [ref=e3]:
+    - link [ref=e4] [cursor=pointer]:
+      - /url: https://pmp.expandtesting.com/
+      - text: PMP Practice
+    - text: "| Free PMP Certification Mock Exam Test +900 Questions & Quizzes"
+    - link [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - text: Software Testing Courses
+  - banner [ref=e10]:
+    - navigation [ref=e11]:
+      - link [ref=e12] [cursor=pointer]:
+        - /url: /
+        - img [ref=e13]
+        - text: Practice
+      - generic [ref=e14]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - button [ref=e17] [cursor=pointer]: Demos
+          - listitem [ref=e18]:
+            - link [ref=e19] [cursor=pointer]:
+              - /url: /#tools
+              - text: Tools
+          - listitem [ref=e20]:
+            - link [ref=e21] [cursor=pointer]:
+              - /url: /tips
+              - text: Tips
+          - listitem [ref=e22]:
+            - link [ref=e23] [cursor=pointer]:
+              - /url: /test-cases
+              - text: Test Cases
+          - listitem [ref=e24]:
+            - link [ref=e25] [cursor=pointer]:
+              - /url: /notes/api/api-docs/
+              - text: API Testing
+          - listitem [ref=e26]:
+            - link [ref=e27] [cursor=pointer]:
+              - /url: /about
+              - text: About
+        - link [ref=e28] [cursor=pointer]:
+          - /url: https://istqb.expandtesting.com/
+          - text: Free ISTQB Mock Exams
+  - main [ref=e29]:
+    - paragraph [ref=e34]:
+      - text: Do you enjoy this platform? ❤️
+      - link [ref=e35] [cursor=pointer]:
+        - /url: https://www.buymeacoffee.com/expandtesting
+        - text: Buy us a coffee
+    - generic [ref=e36]:
+      - insertion [ref=e38]:
+        - generic [ref=e41]:
+          - heading [level=2] [ref=e43]: Discover more
+          - link [ref=e44] [cursor=pointer]:
+            - generic [ref=e45]: API Development Services
+            - img [ref=e47]
+          - link [ref=e49] [cursor=pointer]:
+            - generic [ref=e50]: Selenium WebDriver Course
+            - img [ref=e52]
+          - link [ref=e54] [cursor=pointer]:
+            - generic [ref=e55]: Quality Control & Tracking
+            - img [ref=e57]
+          - link [ref=e59] [cursor=pointer]:
+            - generic [ref=e60]: Internet & Telecom
+            - img [ref=e62]
+          - link [ref=e64] [cursor=pointer]:
+            - generic [ref=e65]: Software Testing Courses
+            - img [ref=e67]
+          - link [ref=e69] [cursor=pointer]:
+            - generic [ref=e70]: Mock Exam Questions
+            - img [ref=e72]
+          - link [ref=e74] [cursor=pointer]:
+            - generic [ref=e75]: Automation Best Practices
+            - img [ref=e77]
+          - link [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: WebdriverIO Example Projects
+            - img [ref=e82]
+      - generic [ref=e86]:
+        - alert [ref=e87]:
+          - heading [level=1] [ref=e88]: Automation Testing Practice WebSite for QA and Developers
+          - heading [level=2] [ref=e89]: Free Test Automation Practice Website for Selenium, Playwright, Cypress, WebdriverIO, and Postman | Web UI and REST API Testing Example
+          - generic [ref=e92]:
+            - link [ref=e93] [cursor=pointer]:
+              - /url: /test-cases
+              - text: Test Cases
+            - link [ref=e94] [cursor=pointer]:
+              - /url: /notes/api/api-docs/
+              - text: API Testing
+            - link [ref=e95] [cursor=pointer]:
+              - /url: /xpath-css-tester
+              - text: Xpath / Css
+          - generic [ref=e99]:
+            - textbox [ref=e100]:
+              - /placeholder: Search an example...
+            - button [ref=e101] [cursor=pointer]: Search
+        - generic [ref=e104]:
+          - generic [ref=e105] [cursor=pointer]: E-commerce BookStore
+          - generic [ref=e106] [cursor=pointer]: Notes React App
+          - generic [ref=e107] [cursor=pointer]: Notes Rest Api
+          - generic [ref=e108] [cursor=pointer]: Web Park App
+          - generic [ref=e109] [cursor=pointer]: Css/Xpath Tool
+          - generic [ref=e110] [cursor=pointer]: Mocha Runner
+        - generic [ref=e111]:
+          - generic [ref=e112]:
+            - heading [level=2] [ref=e113]: Sample applications for practice test automation
+            - generic [ref=e114]:
+              - generic [ref=e116]:
+                - generic [ref=e117]:
+                  - heading [level=3] [ref=e118]:
+                    - link [ref=e119] [cursor=pointer]:
+                      - /url: /inputs
+                      - text: Web inputs
+                  - paragraph [ref=e120]:
+                    - text: This is an example of using input fields such as numbers, text, passwords, or dates on a website
+                    - link [ref=e121] [cursor=pointer]:
+                      - img [ref=e123]
+                      - text: QA Developer Resources
+                - link [ref=e127] [cursor=pointer]:
+                  - /url: /inputs
+                  - text: Try it out
+              - generic [ref=e129]:
+                - generic [ref=e130]:
+                  - heading [level=3] [ref=e131]:
+                    - link [ref=e132] [cursor=pointer]:
+                      - /url: /login
+                      - text: Test Login Page
+                  - paragraph [ref=e133]: Test Login Page for Automation Testing Practice, a common use case for website authentication. You can use Playwright to automate these login test scenarios
+                - link [ref=e136] [cursor=pointer]:
+                  - /url: /login
+                  - text: Try it out
+              - generic [ref=e138]:
+                - generic [ref=e139]:
+                  - heading [level=3] [ref=e140]:
+                    - link [ref=e141] [cursor=pointer]:
+                      - /url: /register
+                      - text: Test Register Page
+                  - paragraph [ref=e142]: Test Register Page for Automation Testing Practice, a common use case for website authentication. You can use Playwright to automate these registration test scenarios
+                - link [ref=e145] [cursor=pointer]:
+                  - /url: /register
+                  - text: Try it out
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - heading [level=3] [ref=e149]:
+                    - link [ref=e150] [cursor=pointer]:
+                      - /url: /forgot-password
+                      - text: Forgot Password Form
+                  - paragraph [ref=e151]: Example can be used for practicing the Forgot Password scenario in automated tests. An email will be sent to indicate password reset instructions
+                - link [ref=e154] [cursor=pointer]:
+                  - /url: /forgot-password
+                  - text: Try it out
+            - generic [ref=e155]:
+              - generic [ref=e157]:
+                - generic [ref=e158]:
+                  - heading [level=3] [ref=e159]:
+                    - link [ref=e160] [cursor=pointer]:
+                      - /url: /otp-login
+                      - text: "OTP: One Time Password"
+                  - paragraph [ref=e161]:
+                    - text: The example of a One Time Password (OTP) illustrates the process of authentication using an OTP code
+                    - link [ref=e162] [cursor=pointer]:
+                      - img [ref=e164]
+                      - text: Software Testing Courses
+                - link [ref=e168] [cursor=pointer]:
+                  - /url: /otp-login
+                  - text: Try it out
+              - generic [ref=e170]:
+                - generic [ref=e171]:
+                  - heading [level=3] [ref=e172]:
+                    - link [ref=e173] [cursor=pointer]:
+                      - /url: /dynamic-table
+                      - text: Dynamic Table
+                  - paragraph [ref=e174]: Generating dynamic table content on every page load can be used as a practice exercise to verify cell values in a dynamic table
+                - link [ref=e177] [cursor=pointer]:
+                  - /url: /dynamic-table
+                  - text: Try it out
+              - generic [ref=e179]:
+                - generic [ref=e180]:
+                  - heading [level=3] [ref=e181]:
+                    - link [ref=e182] [cursor=pointer]:
+                      - /url: /dynamic-pagination-table
+                      - text: Dynamic Pagination Table
+                  - paragraph [ref=e183]: A dynamic paginated table for automation testing, allowing row selection (3, 5, or more) with sorting and filtering via DataTables
+                - link [ref=e186] [cursor=pointer]:
+                  - /url: /dynamic-pagination-table
+                  - text: Try it out
+              - generic [ref=e188]:
+                - generic [ref=e189]:
+                  - heading [level=3] [ref=e190]:
+                    - link [ref=e191] [cursor=pointer]:
+                      - /url: /locators
+                      - text: Locators Page
+                  - paragraph [ref=e192]: This page provides examples of different locators that can be used in automated tests, such as CSS selectors, XPath, Playwright locators and more
+                - link [ref=e195] [cursor=pointer]:
+                  - /url: /locators
+                  - text: Try it out
+            - generic [ref=e196]:
+              - generic [ref=e198]:
+                - generic [ref=e199]:
+                  - heading [level=3] [ref=e200]:
+                    - link [ref=e201] [cursor=pointer]:
+                      - /url: /my-browser
+                      - text: My Browser Information
+                  - paragraph [ref=e202]: This page, upon clicking the 'Browser Type' button, detects the name of your browser and displays it for you
+                - link [ref=e205] [cursor=pointer]:
+                  - /url: /my-browser
+                  - text: Try it out
+              - generic [ref=e207]:
+                - generic [ref=e208]:
+                  - heading [level=3] [ref=e209]:
+                    - link [ref=e210] [cursor=pointer]:
+                      - /url: /radio-buttons
+                      - text: Radio Buttons
+                  - paragraph [ref=e211]: Radio Buttons example can be used for practicing automated tests
+                - link [ref=e214] [cursor=pointer]:
+                  - /url: /radio-buttons
+                  - text: Try it out
+              - generic [ref=e216]:
+                - generic [ref=e217]:
+                  - heading [level=3] [ref=e218]:
+                    - link [ref=e219] [cursor=pointer]:
+                      - /url: /drag-and-drop
+                      - text: Drag and Drop
+                  - paragraph [ref=e220]: Example (Drag and Drop) can be used for practicing Drag and Drop challenges in automated tests
+                - link [ref=e223] [cursor=pointer]:
+                  - /url: /drag-and-drop
+                  - text: Try it out
+              - generic [ref=e225]:
+                - generic [ref=e226]:
+                  - heading [level=3] [ref=e227]:
+                    - link [ref=e228] [cursor=pointer]:
+                      - /url: /drag-and-drop-circles
+                      - text: Drag and Drop Circles
+                  - paragraph [ref=e229]: Example (Drag and Drop Circles) can be used for practicing Drag and Drop challenges in automated tests
+                - link [ref=e232] [cursor=pointer]:
+                  - /url: /drag-and-drop-circles
+                  - text: Try it out
+            - generic [ref=e233]:
+              - generic [ref=e235]:
+                - generic [ref=e236]:
+                  - heading [level=3] [ref=e237]:
+                    - link [ref=e238] [cursor=pointer]:
+                      - /url: /form-validation
+                      - text: Form Validation
+                  - insertion [ref=e240]:
+                    - generic [ref=e243]:
+                      - heading [level=2] [ref=e245]: Discover more
+                      - link [ref=e246] [cursor=pointer]:
+                        - generic [ref=e247]: Web Browsers
+                        - img [ref=e249]
+                      - link [ref=e251] [cursor=pointer]:
+                        - generic [ref=e252]: Website Testing Services
+                        - img [ref=e254]
+                      - link [ref=e256] [cursor=pointer]:
+                        - generic [ref=e257]: Cypress Testing Framework
+                        - img [ref=e259]
+                      - link [ref=e261] [cursor=pointer]:
+                        - generic [ref=e262]: Playwright Testing Strategies
+                        - img [ref=e264]
+                      - link [ref=e266] [cursor=pointer]:
+                        - generic [ref=e267]: REST API Examples
+                        - img [ref=e269]
+                      - link [ref=e271] [cursor=pointer]:
+                        - generic [ref=e272]: WebdriverIO Tutorials
+                        - img [ref=e274]
+                      - link [ref=e276] [cursor=pointer]:
+                        - generic [ref=e277]: Computers & Electronics
+                        - img [ref=e279]
+                      - link [ref=e281] [cursor=pointer]:
+                        - generic [ref=e282]: Automation Testing Tools
+                        - img [ref=e284]
+                  - paragraph [ref=e286]:
+                    - text: Example of Form Validation Using Bootstrap and JavaScript Technologies
+                    - link [ref=e287] [cursor=pointer]:
+                      - img [ref=e289]
+                      - text: Website Development Services
+                - link [ref=e293] [cursor=pointer]:
+                  - /url: /form-validation
+                  - text: Try it out
+              - generic [ref=e295]:
+                - generic [ref=e296]:
+                  - heading [level=3] [ref=e297]:
+                    - link [ref=e298] [cursor=pointer]:
+                      - /url: /upload
+                      - text: File Upload
+                  - insertion [ref=e300]:
+                    - generic [ref=e303]:
+                      - heading [level=2] [ref=e305]: Discover more
+                      - link [ref=e306] [cursor=pointer]:
+                        - generic [ref=e307]: API Testing Tools
+                        - img [ref=e309]
+                      - link [ref=e311] [cursor=pointer]:
+                        - generic [ref=e312]: Open Source
+                        - img [ref=e314]
+                      - link [ref=e316] [cursor=pointer]:
+                        - generic [ref=e317]: Selenium Training
+                        - img [ref=e319]
+                      - link [ref=e321] [cursor=pointer]:
+                        - generic [ref=e322]: API Integration Solutions
+                        - img [ref=e324]
+                      - link [ref=e326] [cursor=pointer]:
+                        - generic [ref=e327]: Cypress E-commerce Testing
+                        - img [ref=e329]
+                      - link [ref=e331] [cursor=pointer]:
+                        - generic [ref=e332]: Programming
+                        - img [ref=e334]
+                      - link [ref=e336] [cursor=pointer]:
+                        - generic [ref=e337]: Automation practice website
+                        - img [ref=e339]
+                      - link [ref=e341] [cursor=pointer]:
+                        - generic [ref=e342]: Development Tools
+                        - img [ref=e344]
+                  - paragraph [ref=e346]: Example can be used for practicing upload files scenario in automated tests
+                - link [ref=e349] [cursor=pointer]:
+                  - /url: /upload
+                  - text: Try it out
+              - generic [ref=e351]:
+                - generic [ref=e352]:
+                  - heading [level=3] [ref=e353]:
+                    - link [ref=e354] [cursor=pointer]:
+                      - /url: /download
+                      - text: File Downloader
+                  - paragraph [ref=e355]: Example can be used for practicing download files scenario in automated tests
+                - link [ref=e358] [cursor=pointer]:
+                  - /url: /download
+                  - text: Try it out
+              - generic [ref=e360]:
+                - generic [ref=e361]:
+                  - heading [level=3] [ref=e362]:
+                    - link [ref=e363] [cursor=pointer]:
+                      - /url: /add-remove-elements
+                      - text: Add/Remove Elements
+                  - paragraph [ref=e364]: Dynamically adding and removing web elements
+                - link [ref=e367] [cursor=pointer]:
+                  - /url: /add-remove-elements
+                  - text: Try it out
+            - generic [ref=e368]:
+              - generic [ref=e370]:
+                - generic [ref=e371]:
+                  - heading [level=3] [ref=e372]:
+                    - link [ref=e373] [cursor=pointer]:
+                      - /url: /download-secure
+                      - text: Secure File Download
+                  - paragraph [ref=e374]: This example shows a secure download page that can only be accessed with authentication and can be used for practicing automated tests
+                - link [ref=e377] [cursor=pointer]:
+                  - /url: /download-secure
+                  - text: Try it out
+              - generic [ref=e379]:
+                - generic [ref=e380]:
+                  - heading [level=3] [ref=e381]:
+                    - link [ref=e382] [cursor=pointer]:
+                      - /url: /notification-message
+                      - text: Notification Message
+                  - paragraph [ref=e383]: This example shows a dynamic notification message that can be used for practicing automated testing
+                - link [ref=e386] [cursor=pointer]:
+                  - /url: /notification-message
+                  - text: Try it out
+              - generic [ref=e388]:
+                - generic [ref=e389]:
+                  - heading [level=3] [ref=e390]:
+                    - link [ref=e391] [cursor=pointer]:
+                      - /url: /autocomplete
+                      - text: Autocomplete
+                  - paragraph [ref=e392]: Example can be used for practicing Autocomplete challenges in automated tests
+                - link [ref=e395] [cursor=pointer]:
+                  - /url: /autocomplete
+                  - text: Try it out
+              - generic [ref=e397]:
+                - generic [ref=e398]:
+                  - heading [level=3] [ref=e399]:
+                    - link [ref=e400] [cursor=pointer]:
+                      - /url: /spies-stubs-clocks
+                      - text: Cypress spies, stubs and clocks
+                  - paragraph [ref=e401]: Examples of using (cy.spy, cy.stub, cy.clock) stubs, spies, and controlling clock time are useful for practicing automated tests
+                - link [ref=e404] [cursor=pointer]:
+                  - /url: /spies-stubs-clocks
+                  - text: Try it out
+            - generic [ref=e405]:
+              - generic [ref=e407]:
+                - generic [ref=e408]:
+                  - heading [level=3] [ref=e409]:
+                    - link [ref=e410] [cursor=pointer]:
+                      - /url: /challenging-dom
+                      - text: Challenging DOM
+                  - paragraph [ref=e411]:
+                    - text: Challenging DOM example to illustrate the challenges of finding good locators for automated tests
+                    - link [ref=e412] [cursor=pointer]:
+                      - img [ref=e414]
+                      - text: Factory Automation
+                - link [ref=e418] [cursor=pointer]:
+                  - /url: /challenging-dom
+                  - text: Try it out
+              - generic [ref=e420]:
+                - generic [ref=e421]:
+                  - heading [level=3] [ref=e422]:
+                    - link [ref=e423] [cursor=pointer]:
+                      - /url: /large
+                      - text: Large & Deep DOM
+                  - paragraph [ref=e424]: Large & Deep DOM example with nested levels deep to illustrate the challenges of finding good locators for automated tests
+                - link [ref=e427] [cursor=pointer]:
+                  - /url: /large
+                  - text: Try it out
+              - generic [ref=e429]:
+                - generic [ref=e430]:
+                  - heading [level=3] [ref=e431]:
+                    - link [ref=e432] [cursor=pointer]:
+                      - /url: /shadowdom
+                      - text: Shadow DOM
+                  - paragraph [ref=e433]: Example can be used for practicing Shadow DOM challenges in automated tests
+                - link [ref=e436] [cursor=pointer]:
+                  - /url: /shadowdom
+                  - text: Try it out
+              - generic [ref=e438]:
+                - generic [ref=e439]:
+                  - heading [level=3] [ref=e440]:
+                    - link [ref=e441] [cursor=pointer]:
+                      - /url: /typos
+                      - text: Typos
+                  - paragraph [ref=e442]: This example demonstrates a typo being introduced. It does it randomly on each page load
+                - link [ref=e445] [cursor=pointer]:
+                  - /url: /typos
+                  - text: Try it out
+            - generic [ref=e446]:
+              - generic [ref=e448]:
+                - generic [ref=e449]:
+                  - heading [level=3] [ref=e450]:
+                    - link [ref=e451] [cursor=pointer]:
+                      - /url: /my-ip
+                      - text: MyIP Address
+                  - paragraph [ref=e452]: The web page show you your public IP address
+                - link [ref=e455] [cursor=pointer]:
+                  - /url: /my-ip
+                  - text: Try it out
+              - generic [ref=e457]:
+                - generic [ref=e458]:
+                  - heading [level=3] [ref=e459]:
+                    - link [ref=e460] [cursor=pointer]:
+                      - /url: /broken-images
+                      - text: Broken Images
+                  - paragraph [ref=e461]: Example can be used for practicing Broken Images challenges in automated tests
+                - link [ref=e464] [cursor=pointer]:
+                  - /url: /broken-images
+                  - text: Try it out
+              - generic [ref=e466]:
+                - generic [ref=e467]:
+                  - heading [level=3] [ref=e468]:
+                    - link [ref=e469] [cursor=pointer]:
+                      - /url: /infinite-scroll
+                      - text: Infinite Scroll
+                  - paragraph [ref=e470]: Example can be used for practicing Infinite Scroll challenges in automated tests
+                - link [ref=e473] [cursor=pointer]:
+                  - /url: /infinite-scroll
+                  - text: Try it out
+              - generic [ref=e475]:
+                - generic [ref=e476]:
+                  - heading [level=3] [ref=e477]:
+                    - link [ref=e478] [cursor=pointer]:
+                      - /url: /slow
+                      - text: Slow Resources
+                  - paragraph [ref=e479]: This example demonstrates a slow web resource and can be utilized for practicing automation testing challenges
+                - link [ref=e482] [cursor=pointer]:
+                  - /url: /slow
+                  - text: Try it out
+            - generic [ref=e483]:
+              - generic [ref=e485]:
+                - generic [ref=e486]:
+                  - heading [level=3] [ref=e487]:
+                    - link [ref=e488] [cursor=pointer]:
+                      - /url: /js-dialogs
+                      - text: JavaScript Dialogs
+                  - paragraph [ref=e489]:
+                    - text: This page presents examples of various JavaScript Dialogs which can pose challenges for automation efforts.
+                    - link [ref=e490] [cursor=pointer]:
+                      - img [ref=e492]
+                      - text: Selenium WebDriver Course
+                - link [ref=e496] [cursor=pointer]:
+                  - /url: /js-dialogs
+                  - text: Try it out
+              - generic [ref=e498]:
+                - generic [ref=e499]:
+                  - heading [level=3] [ref=e500]:
+                    - link [ref=e501] [cursor=pointer]:
+                      - /url: /javascript-error
+                      - text: JavaScript Error
+                  - paragraph [ref=e502]: This page showcases a JavaScript error in the onload event, serving as an example for practicing the detection of JavaScript errors through automated testing
+                - link [ref=e505] [cursor=pointer]:
+                  - /url: /javascript-error
+                  - text: Try it out
+              - generic [ref=e507]:
+                - generic [ref=e508]:
+                  - heading [level=3] [ref=e509]:
+                    - link [ref=e510] [cursor=pointer]:
+                      - /url: /jqueryui
+                      - text: JQuery UI
+                  - paragraph [ref=e511]: Examples based on JQuery UI can be used for practicing JQuery Widgets challenges in automated tests
+                - link [ref=e514] [cursor=pointer]:
+                  - /url: /jqueryui
+                  - text: Try it out
+              - generic [ref=e516]:
+                - generic [ref=e517]:
+                  - heading [level=3] [ref=e518]:
+                    - link [ref=e519] [cursor=pointer]:
+                      - /url: /jqueryui/menu
+                      - text: JQuery UI Menus
+                  - paragraph [ref=e520]: JQueryUI UI Menu Widgets can be used for practicing challenges related to JQuery Widgets in automated tests
+                - link [ref=e523] [cursor=pointer]:
+                  - /url: /jqueryui/menu
+                  - text: Try it out
+            - generic [ref=e524]:
+              - generic [ref=e526]:
+                - generic [ref=e527]:
+                  - heading [level=3] [ref=e528]:
+                    - link [ref=e529] [cursor=pointer]:
+                      - /url: /abtest
+                      - text: A/B Testing
+                  - paragraph [ref=e530]: A webpage designed to demonstrate the challenges of automating A/B Testing
+                - link [ref=e533] [cursor=pointer]:
+                  - /url: /abtest
+                  - text: Try it out
+              - generic [ref=e535]:
+                - generic [ref=e536]:
+                  - heading [level=3] [ref=e537]:
+                    - link [ref=e538] [cursor=pointer]:
+                      - /url: /checkboxes
+                      - text: Check Boxes
+                  - paragraph [ref=e539]: Enabling and disabling checkboxes
+                - link [ref=e542] [cursor=pointer]:
+                  - /url: /checkboxes
+                  - text: Try it out
+              - generic [ref=e544]:
+                - generic [ref=e545]:
+                  - heading [level=3] [ref=e546]:
+                    - link [ref=e547] [cursor=pointer]:
+                      - /url: /context-menu
+                      - text: Context Menu
+                  - paragraph [ref=e548]: Handling context menus and right-clicks on specific areas
+                - link [ref=e551] [cursor=pointer]:
+                  - /url: /context-menu
+                  - text: Try it out
+              - generic [ref=e553]:
+                - generic [ref=e554]:
+                  - heading [level=3] [ref=e555]:
+                    - link [ref=e556] [cursor=pointer]:
+                      - /url: /key-presses
+                      - text: Key Presses
+                  - paragraph [ref=e557]: Example can be used for practicing automated tests of key presses
+                - link [ref=e560] [cursor=pointer]:
+                  - /url: /key-presses
+                  - text: Try it out
+            - generic [ref=e561]:
+              - generic [ref=e563]:
+                - generic [ref=e564]:
+                  - heading [level=3] [ref=e565]:
+                    - link [ref=e566] [cursor=pointer]:
+                      - /url: /disappearing-elements
+                      - text: Disappearing Elements
+                  - paragraph [ref=e567]:
+                    - text: This example illustrates how elements on a webpage change by appearing and disappearing on each page reload
+                    - link [ref=e568] [cursor=pointer]:
+                      - img [ref=e570]
+                      - text: Playwright Automation Guide
+                - link [ref=e574] [cursor=pointer]:
+                  - /url: /disappearing-elements
+                  - text: Try it out
+              - generic [ref=e576]:
+                - generic [ref=e577]:
+                  - heading [level=3] [ref=e578]:
+                    - link [ref=e579] [cursor=pointer]:
+                      - /url: /context-menu
+                      - text: Context Menu
+                  - paragraph [ref=e580]: This example illustrates how context menu items, which are custom options, appear in the right-click menu
+                - link [ref=e583] [cursor=pointer]:
+                  - /url: /context-menu
+                  - text: Try it out
+              - generic [ref=e585]:
+                - generic [ref=e586]:
+                  - heading [level=3] [ref=e587]:
+                    - link [ref=e588] [cursor=pointer]:
+                      - /url: /dropdown
+                      - text: Dropdown List
+                  - paragraph [ref=e589]: Example can be used for practicing automated tests of a dropdown menu list
+                - link [ref=e592] [cursor=pointer]:
+                  - /url: /dropdown
+                  - text: Try it out
+              - generic [ref=e594]:
+                - generic [ref=e595]:
+                  - heading [level=3] [ref=e596]:
+                    - link [ref=e597] [cursor=pointer]:
+                      - /url: /redirector
+                      - text: Redirect Link
+                  - paragraph [ref=e598]: Example can be used for practicing redirect challenges in automated tests
+                - link [ref=e601] [cursor=pointer]:
+                  - /url: /redirector
+                  - text: Try it out
+            - generic [ref=e602]:
+              - generic [ref=e604]:
+                - generic [ref=e605]:
+                  - heading [level=3] [ref=e606]:
+                    - link [ref=e607] [cursor=pointer]:
+                      - /url: /geolocation
+                      - text: Geolocation
+                  - paragraph [ref=e608]: Example can be used for practicing geolocation challenges in automated tests
+                - link [ref=e611] [cursor=pointer]:
+                  - /url: /geolocation
+                  - text: Try it out
+              - generic [ref=e613]:
+                - generic [ref=e614]:
+                  - heading [level=3] [ref=e615]:
+                    - link [ref=e616] [cursor=pointer]:
+                      - /url: /horizontal-slider
+                      - text: Horizontal Slider
+                  - paragraph [ref=e617]: Example can be used for practicing automated tests for horizontal slider
+                - link [ref=e620] [cursor=pointer]:
+                  - /url: /horizontal-slider
+                  - text: Try it out
+              - generic [ref=e622]:
+                - generic [ref=e623]:
+                  - heading [level=3] [ref=e624]:
+                    - link [ref=e625] [cursor=pointer]:
+                      - /url: /hovers
+                      - text: Hovers
+                  - paragraph [ref=e626]: Example can be used for practicing hovers challenges in automated tests
+                - link [ref=e629] [cursor=pointer]:
+                  - /url: /hovers
+                  - text: Try it out
+              - generic [ref=e631]:
+                - generic [ref=e632]:
+                  - heading [level=3] [ref=e633]:
+                    - link [ref=e634] [cursor=pointer]:
+                      - /url: /floating-menu
+                      - text: Floating Menu
+                  - paragraph [ref=e635]: Examples can be utilized for practicing Floating Menu challenges in automated tests
+                - link [ref=e638] [cursor=pointer]:
+                  - /url: /floating-menu
+                  - text: Try it out
+            - generic [ref=e639]:
+              - generic [ref=e641]:
+                - generic [ref=e642]:
+                  - heading [level=3] [ref=e643]:
+                    - link [ref=e644] [cursor=pointer]:
+                      - /url: /iframe
+                      - text: IFrame
+                  - paragraph [ref=e645]:
+                    - text: Examples can be utilized for practicing IFrames (Internal & External) challenges in automated tests
+                    - link [ref=e646] [cursor=pointer]:
+                      - img [ref=e648]
+                      - text: Software
+                - link [ref=e652] [cursor=pointer]:
+                  - /url: /iframe
+                  - text: Try it out
+              - generic [ref=e654]:
+                - generic [ref=e655]:
+                  - heading [level=3] [ref=e656]:
+                    - link [ref=e657] [cursor=pointer]:
+                      - /url: /windows
+                      - text: Multiple Windows
+                  - paragraph [ref=e658]: Example can be used for opening Multiple Windows
+                - link [ref=e661] [cursor=pointer]:
+                  - /url: /windows
+                  - text: Try it out
+              - generic [ref=e663]:
+                - generic [ref=e664]:
+                  - heading [level=3] [ref=e665]:
+                    - link [ref=e666] [cursor=pointer]:
+                      - /url: /tables
+                      - text: Sortable Data Tables
+                  - paragraph [ref=e667]: Examples of sortable data tables can be used to practice challenges with tables in automated tests
+                - link [ref=e670] [cursor=pointer]:
+                  - /url: /tables
+                  - text: Try it out
+              - generic [ref=e672]:
+                - generic [ref=e673]:
+                  - heading [level=3] [ref=e674]:
+                    - link [ref=e675] [cursor=pointer]:
+                      - /url: /tooltips
+                      - text: Tooltips
+                  - paragraph [ref=e676]: A tooltip is a small descriptive message that appears near a view when users long press the view or hover their mouse over it
+                - link [ref=e679] [cursor=pointer]:
+                  - /url: /tooltips
+                  - text: Try it out
+            - generic [ref=e680]:
+              - generic [ref=e682]:
+                - generic [ref=e683]:
+                  - heading [level=3] [ref=e684]:
+                    - link [ref=e685] [cursor=pointer]:
+                      - /url: /dynamic-content
+                      - text: Dynamic Content
+                  - paragraph [ref=e686]: This example demonstrates the ever-evolving nature of content by loading new text and images on each page refresh
+                - link [ref=e689] [cursor=pointer]:
+                  - /url: /dynamic-content
+                  - text: Try it out
+              - generic [ref=e691]:
+                - generic [ref=e692]:
+                  - heading [level=3] [ref=e693]:
+                    - link [ref=e694] [cursor=pointer]:
+                      - /url: /dynamic-controls
+                      - text: Dynamic Controls
+                  - paragraph [ref=e695]: This example demonstrates when elements (e.g., checkbox, input field, etc.) are changed asynchronously
+                - link [ref=e698] [cursor=pointer]:
+                  - /url: /dynamic-controls
+                  - text: Try it out
+              - generic [ref=e700]:
+                - generic [ref=e701]:
+                  - heading [level=3] [ref=e702]:
+                    - link [ref=e703] [cursor=pointer]:
+                      - /url: /dynamic-loading
+                      - text: Dynamic Loading
+                  - paragraph [ref=e704]: The page automatically gets updated (e.g. hiding elements, showing elements, updating copy, etc) through the use of JavaScript
+                - link [ref=e707] [cursor=pointer]:
+                  - /url: /dynamic-loading
+                  - text: Try it out
+              - generic [ref=e709]:
+                - generic [ref=e710]:
+                  - heading [level=3] [ref=e711]:
+                    - link [ref=e712] [cursor=pointer]:
+                      - /url: /shifting-content
+                      - text: Shifting Content
+                  - paragraph [ref=e713]: These examples demonstrate elements on a page shifting a few pixels in either direction on each page load
+                - link [ref=e716] [cursor=pointer]:
+                  - /url: /shifting-content
+                  - text: Try it out
+            - generic [ref=e717]:
+              - generic [ref=e719]:
+                - generic [ref=e720]:
+                  - heading [level=3] [ref=e721]:
+                    - link [ref=e722] [cursor=pointer]:
+                      - /url: /status-codes
+                      - text: HTTP Status Codes
+                  - paragraph [ref=e723]:
+                    - text: This page compiles a list of examples for using HTTP status codes. Each page returns a specific code and can be utilized for practicing automated tests
+                    - link [ref=e724] [cursor=pointer]:
+                      - img [ref=e726]
+                      - text: WebdriverIO Example Projects
+                - link [ref=e730] [cursor=pointer]:
+                  - /url: /status-codes
+                  - text: Try it out
+              - generic [ref=e732]:
+                - generic [ref=e733]:
+                  - heading [level=3] [ref=e734]:
+                    - link [ref=e735] [cursor=pointer]:
+                      - /url: /dynamic-id
+                      - text: Dynamic ID
+                  - paragraph [ref=e736]: Make sure you are not recording dynamic IDs of elements
+                - link [ref=e739] [cursor=pointer]:
+                  - /url: /dynamic-id
+                  - text: Try it out
+              - generic [ref=e741]:
+                - generic [ref=e742]:
+                  - heading [level=3] [ref=e743]:
+                    - link [ref=e744] [cursor=pointer]:
+                      - /url: /entry-ad
+                      - text: Entry Ad
+                  - paragraph [ref=e745]: Displays an modal ad on page load. If closed, it will not appear on subsequent page loads
+                - link [ref=e748] [cursor=pointer]:
+                  - /url: /entry-ad
+                  - text: Try it out
+              - generic [ref=e750]:
+                - generic [ref=e751]:
+                  - heading [level=3] [ref=e752]:
+                    - link [ref=e753] [cursor=pointer]:
+                      - /url: /exit-intent
+                      - text: Exit Intent
+                  - paragraph [ref=e754]: An example of when a mouse goes out of viewport, a modal window will appear
+                - link [ref=e757] [cursor=pointer]:
+                  - /url: /exit-intent
+                  - text: Try it out
+            - generic [ref=e758]:
+              - generic [ref=e760]:
+                - generic [ref=e761]:
+                  - heading [level=3] [ref=e762]:
+                    - link [ref=e763] [cursor=pointer]:
+                      - /url: /contact
+                      - text: Contact Us
+                  - paragraph [ref=e764]: This example showcases a contact page utilizing a standard form
+                - link [ref=e767] [cursor=pointer]:
+                  - /url: /contact
+                  - text: Try it out
+              - generic [ref=e769]:
+                - generic [ref=e770]:
+                  - heading [level=3] [ref=e771]:
+                    - link [ref=e772] [cursor=pointer]:
+                      - /url: /google-tracking-events
+                      - text: Google Tracking Events
+                  - paragraph [ref=e773]: This page provides examples of Google tracking events, including common events that can be used to monitor user behavior on a website.
+                - link [ref=e776] [cursor=pointer]:
+                  - /url: /google-tracking-events
+                  - text: Try it out
+              - generic [ref=e778]:
+                - generic [ref=e779]:
+                  - heading [level=3] [ref=e780]:
+                    - link [ref=e781] [cursor=pointer]:
+                      - /url: /users/1
+                      - text: Sample User Profile
+                  - paragraph [ref=e782]: Sample User Profile page for Automation Testing Practice
+                - link [ref=e785] [cursor=pointer]:
+                  - /url: /users/1
+                  - text: Try it out
+              - generic [ref=e787]:
+                - generic [ref=e788]:
+                  - heading [level=3] [ref=e789]:
+                    - link [ref=e790] [cursor=pointer]:
+                      - /url: /feedback
+                      - text: Sample Feedback page
+                  - paragraph [ref=e791]: Sample Feedback page for Automation Testing Practice with Selenium
+                - link [ref=e794] [cursor=pointer]:
+                  - /url: /feedback
+                  - text: Try it out
+            - generic [ref=e795]:
+              - generic [ref=e797]:
+                - generic [ref=e798]:
+                  - heading [level=3] [ref=e799]:
+                    - link [ref=e800] [cursor=pointer]:
+                      - /url: /scrollbars
+                      - text: Scrollbars
+                  - paragraph [ref=e801]:
+                    - text: Scrolling an element into view may be a tricky task in automated tests
+                    - link [ref=e802] [cursor=pointer]:
+                      - img [ref=e804]
+                      - text: QA Developer Resources
+                - link [ref=e808] [cursor=pointer]:
+                  - /url: /scrollbars
+                  - text: Try it out
+              - generic [ref=e810]:
+                - generic [ref=e811]:
+                  - heading [level=3] [ref=e812]:
+                    - link [ref=e813] [cursor=pointer]:
+                      - /url: /cookie-alert
+                      - text: Cookie Consent Alert
+                  - paragraph [ref=e814]: This page provides an example of using a cookie alert pop-up window, which can be used for practicing automated tests and managing cookies
+                - link [ref=e817] [cursor=pointer]:
+                  - /url: /cookie-alert
+                  - text: Try it out
+              - generic [ref=e819]:
+                - generic [ref=e820]:
+                  - heading [level=3] [ref=e821]:
+                    - link [ref=e822] [cursor=pointer]:
+                      - /url: /http-headers
+                      - text: HTTP Headers
+                  - paragraph [ref=e823]: This page displays all HTTP headers that are sent to the server when visiting this page
+                - link [ref=e826] [cursor=pointer]:
+                  - /url: /http-headers
+                  - text: Try it out
+              - generic [ref=e828]:
+                - generic [ref=e829]:
+                  - heading [level=3] [ref=e830]:
+                    - link [ref=e831] [cursor=pointer]:
+                      - /url: /console-logs
+                      - text: Check console logs
+                  - paragraph [ref=e832]: This page is designed to demonstrate how to output messages to the browser console using JavaScript, including logging, tables, warnings, and errors
+                - link [ref=e835] [cursor=pointer]:
+                  - /url: /console-logs
+                  - text: Try it out
+            - generic [ref=e836]:
+              - generic [ref=e838]:
+                - generic [ref=e839]:
+                  - heading [level=3] [ref=e840]:
+                    - link [ref=e841] [cursor=pointer]:
+                      - /url: /notes/app/login
+                      - text: OAuth 2.0 providers
+                  - paragraph [ref=e842]: Example of using LinkedIn and Google OAuth 2.0 providers to register or login into an application
+                - link [ref=e845] [cursor=pointer]:
+                  - /url: /notes/app/login
+                  - text: Try it out
+              - generic [ref=e847]:
+                - generic [ref=e848]:
+                  - heading [level=3] [ref=e849]:
+                    - link [ref=e850] [cursor=pointer]:
+                      - /url: /basic-auth
+                      - text: "Basic Authentication (user and pass: admin)"
+                  - paragraph [ref=e851]: This example utilizes Basic Auth, which can be used for practicing automated testing
+                - link [ref=e854] [cursor=pointer]:
+                  - /url: /basic-auth
+                  - text: Try it out
+              - generic [ref=e856]:
+                - generic [ref=e857]:
+                  - heading [level=3] [ref=e858]:
+                    - link [ref=e859] [cursor=pointer]:
+                      - /url: /digest-auth
+                      - text: "Digest Authentication (user and pass: admin)"
+                  - paragraph [ref=e860]: This example utilizes Digest Auth, which can be used for practicing automated testing
+                - link [ref=e863] [cursor=pointer]:
+                  - /url: /digest-auth
+                  - text: Try it out
+              - generic [ref=e865]:
+                - generic [ref=e866]:
+                  - heading [level=3] [ref=e867]:
+                    - link [ref=e868] [cursor=pointer]:
+                      - /url: /random-number
+                      - text: Random Number
+                  - paragraph [ref=e869]: This example generates a random number on each page load, which can be used for practicing automated testing
+                - link [ref=e872] [cursor=pointer]:
+                  - /url: /random-number
+                  - text: Try it out
+            - generic [ref=e873]:
+              - generic [ref=e875]:
+                - generic [ref=e876]:
+                  - heading [level=3] [ref=e877]:
+                    - link [ref=e878] [cursor=pointer]:
+                      - /url: /flaky-test
+                      - text: Flaky Test Page Example
+                  - paragraph [ref=e879]:
+                    - text: This page is designed to demonstrate a flaky test scenario, which can be used for practicing automated testing
+                    - link [ref=e880] [cursor=pointer]:
+                      - img [ref=e882]
+                      - text: Computer Science
+                - link [ref=e886] [cursor=pointer]:
+                  - /url: /flaky-test
+                  - text: Try it out
+              - generic [ref=e888]:
+                - generic [ref=e889]:
+                  - heading [level=3] [ref=e890]:
+                    - link [ref=e891] [cursor=pointer]:
+                      - /url: /about
+                      - text: About Page
+                  - paragraph [ref=e892]: An example of an About page that can be used for practicing automated tests
+                - link [ref=e895] [cursor=pointer]:
+                  - /url: /about
+                  - text: Try it out
+          - generic [ref=e896]:
+            - heading [level=2] [ref=e897]: Apps for Automation Testing Practice Exercises
+            - generic [ref=e898]:
+              - generic [ref=e900]:
+                - generic [ref=e901]:
+                  - heading [level=3] [ref=e902]:
+                    - link [ref=e903] [cursor=pointer]:
+                      - /url: /notes/app
+                      - text: Notes App | React
+                  - paragraph [ref=e904]: A React app for managing tasks with notes. Includes editing, completion tracking, and search/filter features. Ideal for automated testing of modern apps
+                - link [ref=e907] [cursor=pointer]:
+                  - /url: /notes/app
+                  - text: Try it out
+              - generic [ref=e909]:
+                - generic [ref=e910]:
+                  - heading [level=3] [ref=e911]:
+                    - link [ref=e912] [cursor=pointer]:
+                      - /url: /webpark
+                      - text: Web Parking
+                  - paragraph [ref=e913]: Web-based parking e-commerce app demonstrates BDD and testing challenges and opportunities to work with business rules & automated e2e scenarios & BDD Tools
+                - link [ref=e916] [cursor=pointer]:
+                  - /url: /webpark
+                  - text: Try it out
+              - generic [ref=e918]:
+                - generic [ref=e919]:
+                  - heading [level=3] [ref=e920]:
+                    - link [ref=e921] [cursor=pointer]:
+                      - /url: /bmi
+                      - text: BMI Calculator
+                  - paragraph [ref=e922]: Demo Body Mass index (BMI) Application for automated testing practice
+                - link [ref=e925] [cursor=pointer]:
+                  - /url: /bmi
+                  - text: Try it out
+              - generic [ref=e927]:
+                - generic [ref=e928]:
+                  - heading [level=3] [ref=e929]:
+                    - link [ref=e930] [cursor=pointer]:
+                      - /url: /secure-password-checker
+                      - text: Secure Password Checker
+                  - paragraph [ref=e931]: Secure Password Checker Application page
+                - link [ref=e934] [cursor=pointer]:
+                  - /url: /secure-password-checker
+                  - text: Try it out
+            - generic [ref=e935]:
+              - generic [ref=e937]:
+                - generic [ref=e938]:
+                  - heading [level=3] [ref=e939]:
+                    - link [ref=e940] [cursor=pointer]:
+                      - /url: /tracalorie
+                      - text: Calorie Tracker
+                  - paragraph [ref=e941]:
+                    - text: Calorie Tracker Application
+                    - link [ref=e942] [cursor=pointer]:
+                      - img [ref=e944]
+                      - text: Software Testing Courses
+                - link [ref=e948] [cursor=pointer]:
+                  - /url: /tracalorie
+                  - text: Try it out
+              - generic [ref=e950]:
+                - generic [ref=e951]:
+                  - heading [level=3] [ref=e952]:
+                    - link [ref=e953] [cursor=pointer]:
+                      - /url: /color-wheel
+                      - text: Color Wheel
+                  - paragraph [ref=e954]: "Demo application: Working with colors"
+                - link [ref=e957] [cursor=pointer]:
+                  - /url: /color-wheel
+                  - text: Try it out
+              - generic [ref=e959]:
+                - generic [ref=e960]:
+                  - heading [level=3] [ref=e961]:
+                    - link [ref=e962] [cursor=pointer]:
+                      - /url: /bookstore
+                      - text: Ecommerce BookStore
+                  - paragraph [ref=e963]: E-commerce Bookstore Example Using Stripe Provider for Practicing Automated Tests with Playwright
+                - link [ref=e966] [cursor=pointer]:
+                  - /url: /bookstore
+                  - text: Try it out
+              - generic [ref=e968]:
+                - generic [ref=e969]:
+                  - heading [level=3] [ref=e970]:
+                    - link [ref=e971] [cursor=pointer]:
+                      - /url: /cars
+                      - text: Cars Showroom
+                  - paragraph [ref=e972]: A demo with separate UI and API layers for practicing automated UI testing with Playwright.
+                - link [ref=e975] [cursor=pointer]:
+                  - /url: /cars
+                  - text: Try it out
+          - generic [ref=e976]:
+            - heading [level=2] [ref=e977]: REST APIs for Automation Testing Practice Exercises
+            - generic [ref=e978]:
+              - generic [ref=e980]:
+                - generic [ref=e981]:
+                  - heading [level=3] [ref=e982]:
+                    - link [ref=e983] [cursor=pointer]:
+                      - /url: /notes/api/api-docs/
+                      - text: "API Testing: Notes API | Swagger"
+                  - paragraph [ref=e984]: "API Testing: Notes API Swagger Documentation"
+                - link [ref=e987] [cursor=pointer]:
+                  - /url: /notes/api/api-docs/
+                  - text: Try it out
+              - generic [ref=e989]:
+                - generic [ref=e990]:
+                  - heading [level=3] [ref=e991]:
+                    - link [ref=e992] [cursor=pointer]:
+                      - /url: /api/api-docs/
+                      - text: Practice API | Swagger
+                  - paragraph [ref=e993]: Practice WebApp APIs Swagger Documentation
+                - link [ref=e996] [cursor=pointer]:
+                  - /url: /api/api-docs/
+                  - text: Try it out
+              - generic [ref=e998]:
+                - generic [ref=e999]:
+                  - heading [level=3] [ref=e1000]:
+                    - link [ref=e1001] [cursor=pointer]:
+                      - /url: /api/health-check
+                      - text: Health check API
+                  - paragraph [ref=e1002]: An endpoint to quickly check the health status of the system under test's APIs
+                - link [ref=e1005] [cursor=pointer]:
+                  - /url: /api/health-check
+                  - text: Try it out
+              - generic [ref=e1007]:
+                - generic [ref=e1008]:
+                  - heading [level=3] [ref=e1009]:
+                    - link [ref=e1010] [cursor=pointer]:
+                      - /url: /api/my-ip/
+                      - text: MyIP Address API
+                  - paragraph [ref=e1011]: An API endpoint to retrieve the public IP address.
+                - link [ref=e1014] [cursor=pointer]:
+                  - /url: /api/my-ip/
+                  - text: Try it out
+          - generic [ref=e1015]:
+            - heading [level=2] [ref=e1016]: Assertions for Automation Testing Practice Exercises
+            - generic [ref=e1017]:
+              - generic [ref=e1019]:
+                - generic [ref=e1020]:
+                  - heading [level=3] [ref=e1021]:
+                    - link [ref=e1022] [cursor=pointer]:
+                      - /url: /assertions/should-be
+                      - text: Should Be
+                  - paragraph [ref=e1023]:
+                    - text: should be - Asserts that a particular value is truthy or falsy. (Compatible with Cypress, Playwright, Selenium, WebdriverIO, etc.)
+                    - link [ref=e1024] [cursor=pointer]:
+                      - img [ref=e1026]
+                      - text: Factory Automation
+                - link [ref=e1030] [cursor=pointer]:
+                  - /url: /assertions/should-be
+                  - text: Try it out
+              - generic [ref=e1032]:
+                - generic [ref=e1033]:
+                  - heading [level=3] [ref=e1034]:
+                    - link [ref=e1035] [cursor=pointer]:
+                      - /url: /assertions/should-have
+                      - text: Should Have
+                  - paragraph [ref=e1036]: should have - Asserts that a DOM element has a certain attribute or property. (Compatible with Cypress, Playwright, Selenium, WebdriverIO, etc.)
+                - link [ref=e1039] [cursor=pointer]:
+                  - /url: /assertions/should-have
+                  - text: Try it out
+              - generic [ref=e1041]:
+                - generic [ref=e1042]:
+                  - heading [level=3] [ref=e1043]:
+                    - link [ref=e1044] [cursor=pointer]:
+                      - /url: /assertions/should-equal
+                      - text: Should Equal
+                  - paragraph [ref=e1045]: should equal - Asserts that a value is equal to a given reference value. (Compatible with Cypress, Playwright, Selenium, WebdriverIO, etc.)
+                - link [ref=e1048] [cursor=pointer]:
+                  - /url: /assertions/should-equal
+                  - text: Try it out
+              - generic [ref=e1050]:
+                - generic [ref=e1051]:
+                  - heading [level=3] [ref=e1052]:
+                    - link [ref=e1053] [cursor=pointer]:
+                      - /url: /assertions/should-match
+                      - text: Should Match
+                  - paragraph [ref=e1054]: should match - Asserts that a value matches a particular regular expression. (Compatible with Cypress, Playwright, Selenium, WebdriverIO, etc.)
+                - link [ref=e1057] [cursor=pointer]:
+                  - /url: /assertions/should-match
+                  - text: Try it out
+            - generic [ref=e1058]:
+              - generic [ref=e1060]:
+                - generic [ref=e1061]:
+                  - heading [level=3] [ref=e1062]:
+                    - link [ref=e1063] [cursor=pointer]:
+                      - /url: /assertions/should-contain
+                      - text: Should Contain
+                  - paragraph [ref=e1064]: should contain - Asserts that a string includes a particular substring. (Compatible with Cypress, Playwright, Selenium, WebdriverIO, etc.)
+                - link [ref=e1067] [cursor=pointer]:
+                  - /url: /assertions/should-contain
+                  - text: Try it out
+              - generic [ref=e1069]:
+                - generic [ref=e1070]:
+                  - heading [level=3] [ref=e1071]:
+                    - link [ref=e1072] [cursor=pointer]:
+                      - /url: /assertions/should-include
+                      - text: Should Include
+                  - paragraph [ref=e1073]: should include - Asserts that an array or object includes a particular value. (Compatible with Cypress, Playwright, Selenium, WebdriverIO, etc.)
+                - link [ref=e1076] [cursor=pointer]:
+                  - /url: /assertions/should-include
+                  - text: Try it out
+              - generic [ref=e1078]:
+                - generic [ref=e1079]:
+                  - heading [level=3] [ref=e1080]:
+                    - link [ref=e1081] [cursor=pointer]:
+                      - /url: /assertions/should-exist
+                      - text: Should Exist
+                  - paragraph [ref=e1082]: should exist - Asserts that a DOM element exists in the DOM. (Compatible with Cypress, Playwright, Selenium, WebdriverIO, etc.)
+                - link [ref=e1085] [cursor=pointer]:
+                  - /url: /assertions/should-exist
+                  - text: Try it out
+          - generic [ref=e1086]:
+            - heading [level=2] [ref=e1087]: Reports Examples
+            - generic [ref=e1088]:
+              - generic [ref=e1090]:
+                - generic [ref=e1091]:
+                  - heading [level=3] [ref=e1092]:
+                    - link [ref=e1093] [cursor=pointer]:
+                      - /url: /allure-reports
+                      - text: Allure Reports
+                  - paragraph [ref=e1094]:
+                    - text: "Examples of Allure Reports: Allure Report is a flexible, lightweight, multi-language test reporting tool that can be used with Cypress, Selenium, WebdriverIO, Mocha, etc."
+                    - link [ref=e1095] [cursor=pointer]:
+                      - img [ref=e1097]
+                      - text: Software
+                - link [ref=e1101] [cursor=pointer]:
+                  - /url: /allure-reports
+                  - text: Try it out
+              - generic [ref=e1103]:
+                - generic [ref=e1104]:
+                  - heading [level=3] [ref=e1105]:
+                    - link [ref=e1106] [cursor=pointer]:
+                      - /url: /mochawesome-reports
+                      - text: Mochawesome Reports
+                  - paragraph [ref=e1107]: "Examples of Mochawesome Reports: Mochawesome reports are designed in a simple and mobile-friendly way, and they use Chart.js to visualize the test reports based on Mocha"
+                - link [ref=e1110] [cursor=pointer]:
+                  - /url: /mochawesome-reports
+                  - text: Try it out
+          - generic [ref=e1111]:
+            - heading [level=2] [ref=e1112]: Tools for QA and SDET Engineers
+            - generic [ref=e1113]:
+              - generic [ref=e1115]:
+                - generic [ref=e1116]:
+                  - heading [level=3] [ref=e1117]:
+                    - link [ref=e1118] [cursor=pointer]:
+                      - /url: /xpath-css-tester
+                      - text: Xpath and Css Tester
+                  - paragraph [ref=e1119]: Free Online Xpath and Css Selector Tester and Evaluator Tool. Learn CSS and XPath Locator in an easy and fun way
+                - link [ref=e1122] [cursor=pointer]:
+                  - /url: /xpath-css-tester
+                  - text: Try it out
+              - generic [ref=e1124]:
+                - generic [ref=e1125]:
+                  - heading [level=3] [ref=e1126]:
+                    - link [ref=e1127] [cursor=pointer]:
+                      - /url: /mocha-chai-sinon-player
+                      - text: JavaScript, Mocha, Chai, and Sinon Player/Runner
+                  - paragraph [ref=e1128]: Free online JavaScript, Mocha, Chai, and Sinon player tool. Get started with Mocha, Chai, and Sinon using your browser
+                - link [ref=e1131] [cursor=pointer]:
+                  - /url: /mocha-chai-sinon-player
+                  - text: Try it out
+        - generic [ref=e1133]:
+          - heading [level=2] [ref=e1134]: "About this site (Practice Test Automation Website):"
+          - paragraph [ref=e1135]:
+            - text: "Best Practice Test Automation Website for Selenium, Playwright, Cypress, WebdriverIO and Postman : Free Web UI and REST API Examples"
+            - link [ref=e1136] [cursor=pointer]:
+              - img [ref=e1138]
+              - text: Website Development Services
+        - generic [ref=e1141]:
+          - text: "Designed for practicing test automation for web and API using popular tools in the market:"
+          - list [ref=e1142]:
+            - listitem [ref=e1143]:
+              - link [ref=e1144] [cursor=pointer]:
+                - /url: https://www.selenium.dev/
+                - text: Selenium Webdriver
+            - listitem [ref=e1145]:
+              - link [ref=e1146] [cursor=pointer]:
+                - /url: https://playwright.dev/
+                - text: Playwright
+            - listitem [ref=e1147]:
+              - link [ref=e1148] [cursor=pointer]:
+                - /url: https://www.cypress.io/
+                - text: Cypress
+            - listitem [ref=e1149]:
+              - link [ref=e1150] [cursor=pointer]:
+                - /url: https://pptr.dev/
+                - text: Puppeteer
+            - listitem [ref=e1151]:
+              - link [ref=e1152] [cursor=pointer]:
+                - /url: https://webdriver.io/
+                - text: WebDriverIO
+            - listitem [ref=e1153]:
+              - link [ref=e1154] [cursor=pointer]:
+                - /url: https://nightwatchjs.org/
+                - text: Nightwatch
+            - listitem [ref=e1155]:
+              - link [ref=e1156] [cursor=pointer]:
+                - /url: https://axios-http.com/
+                - text: Axios
+            - listitem [ref=e1157]:
+              - link [ref=e1158] [cursor=pointer]:
+                - /url: https://www.postman.com/
+                - text: Postman
+            - listitem [ref=e1159]:
+              - link [ref=e1160] [cursor=pointer]:
+                - /url: https://www.usebruno.com/
+                - text: Bruno
+          - text: "and more... The site offers a variety of dummy examples for automated scenarios that cover many common situations, including:"
+          - list [ref=e1161]:
+            - listitem [ref=e1162]: "The Test Login page: Learn to automate login workflows and find additional examples for multi-factor authentication and OAuth."
+            - listitem [ref=e1163]: "The Test Reset password page: Automate password reset flows, with other examples like email verifications and security questions."
+            - listitem [ref=e1164]: "The validation form: Practice form validation techniques, with extra cases like dynamic form fields and validation rules."
+            - listitem [ref=e1165]: "The calendar and dates page: Automate interactions with date pickers and calendars, and explore more examples for time zone handling and scheduling."
+            - listitem [ref=e1166]: "The drag-and-drop scenario: The drag-and-drop scenario: Implement drag-and-drop functionality, with additional examples like sortable lists and file uploads."
+            - listitem [ref=e1167]: "The shadow DOM dummy page: Work with shadow DOM elements, including more complex scenarios like nested shadow DOMs and style encapsulation."
+            - listitem [ref=e1168]: "JavaScript dialog and popup examples: Automate interactions with dialogs and popups, with further examples including custom modal windows and alert handling."
+            - listitem [ref=e1169]: "Swagger documentation: Test API endpoints using Swagger, and explore other API documentation tools available on the site."
+            - listitem [ref=e1170]: "A modern dummy real-world app using React technology: Practice automation on a React-based application."
+          - text: "This platform also provides a set of tools designed to help QA (Quality Assurance engineers) and SDETs (Software Development Engineers in Test) improve their skills:"
+          - list [ref=e1171]:
+            - listitem [ref=e1172]: "Free CSS and XPath tools with preview capabilities: Enhance your learning experience with additional tools for CSS selector generators, XPath validation, and more."
+            - listitem [ref=e1173]: "A free JavaScript, Mocha, Chai, and Axios editor and runner: Experiment with these tools in the provided JS editor and Mocha runner"
+            - listitem [ref=e1174]: "A color wheel app for fun: Enjoy a playful way to learn about colors, and discover other creative tools available for making the learning process enjoyable."
+          - text: Explore the website for more comprehensive examples and tools to support your test automation learning journey.
+      - insertion [ref=e1176]:
+        - iframe [ref=e1178]:
+          - iframe [ref=f5e1]:
+            - generic [ref=f6e2]:
+              - link "Advertisement" [ref=f6e4] [cursor=pointer]:
+                - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjssHBGWBgyfBz69urJ7YaiyzXbl2_ZHP5S7RjurCVjYh2KSNlHFxfLiiaI0W8KA7oHwl3qpzFCdj8lNDvUkeCe_202vDjB2OcaLeqqdAxyMJYAAmGDHUjAPf5agiiB1HPGRlzloXJZn8MGrV1CW6ENRQXEuu0a-FVuhbVeDkNKwHUJ3J6sSIVH6qB3r1gp6KePk3s4T9_MFp3UFh6-v3XEhjHnV8BVYANHQP860rVxhA0gRVmsdtBCJSFE3AZ3L-TZGCGol8Z-PoicNUewe3i71AYMwIT7XEBAQiQDnrvaXGKui5AT3BuX7CVI9gYzNIgdQMpI4PTeLKPfqd8U4EtsXnG7QyCqnCn8ovdx7cuvCa8JDwuTBZn-cL1otWC95BGZGHQ6ppkyd9PZDJd5X_0wlSKIsqLMPIZiSaPr5sRK1o7OJPkWmKpyfobAFjHPfWrnN-5KLn7JzgywKIC_W5EIYWDGmuS18250grCt9BfRcMGmieT1cEGXtfy5r4qCODsS4Zr5wgpHF1BmUrAhO6_Y2xvYWpo5xvA0h8LM5ZLTVy7aauiuaYVR7GQEcGSivnkOolLSCLlU7YYkS6NF08g6ZNU2fz2mQ3u-Lvl9OhF0uw2V8UKeKXxdogxTxlnbMO7WOgiSn2XaIIu7_b7s29QxoelKjcDaWAR3SbhIDiuMsiZ0n85J3Uhi-p1QrqYo0MfxbaAMV-CxpMyMCtCmtj8NjIp11bbpQYN2YgYzZl-dldKFSrN1Cp7Xm35FTWEFaV9NHckxhrtrWbig8dlFZq4d4v2fFBGGGdcGtkf5dg6ukrs87_yBb7ADZjd78bqCyEUCOHOj8d3jclikIkh_llJVW5yQQHvFFaTn0gTiWJRrbcEB3ZFNZoSbBVm4oH3cnC4f5y9NO-7ifT2BE-RAlcrMxrtC6zDAqsyAU_ifaU4IL4iCWJ8VlaAGpGgPyzSHe4Pf2ow8NVPn_lzzYYEGwXh8S0HYOORKhcm3sKfCqZj8gNJKRMyP2NhWmfT77n09iDvSWNgw6VEwP3_VvhLF8lGbxlNy1JXq6FHEwGmjiDHZyrFWix2nbJ52pTWCpPuL9Zovjr3M0joijHX3tyapI-J00jPRfbjemmPH9-0WM0tzfPdAzIiryXqmr7bU92WI87pQ1_Bv46y0HC9V8s-b-uc8TfY3bcyjI8m-oFcWDxXGhLiWfV88HvU7SDlhAyehiwSTCTXtc5k0keG9qQ0AIV8ZIJtN_ijOdXZ2cN4TqXosnfJhDJc44Z_EKYGR46teYWn-ZpgxGyT63JYaiEjQ0xy7mTV2RBSo_Gj7GdKPXxIWIExj88PDdeV6fuXXQfbeNPbut7uF6aLWctRVmZm3yNjT_5CTqKwhTt1hKCRzaJcOsTPPqtwAWwt527KW7CSRAe-merDvocIntzWwtY8Y0m74at_oGrbI8467PoElRd2bVI9FErZj3puXExR_m1icmTkVQCefqrmP_IcWRuNoex_kon7iQpihkEnIy-TqL7hXcpjGyzhElrpRmVH3zmlWGtTQ5p7moKDexlV4j0NdjkH04b0Djaa46JIo49L6tXnrCAaKA9gIFPz04U5x2cvf7GmlKBziot3a-DI3guVliWtk3gHGDDbpb2E6LYFl5ko4hJgQHlUdRS-pcNJ334fz_C6zN9R7btMu-gt3JWkKtBIi94mTFkc_qnbZfNkMVZFzIwKu_cUCu-sd7mXVBjzBYYcdwdInYI4tBubb2S7GmD9QOfhZEdFHZgHfKjRdk-MwDlhvfGwJhCus_r_YOb6OUepz2p_AjIb9R9QEl9A5coAhcXxjWSXAUHM54SNGww_EzF7KuV6ZrFedKKp2hZYqLF8mYD&sai=AMfl-YTPiIN0GUkFuAXhrxTUTbBHBFlrD_thbQFYAkozhymKXJSFu_MN-IRoSRWM8Ihg_4_ElWyoR06hwM2kzQlNd4pZxABezz3C5dsI9wUwNMJRA_R2MknI_uzKfZ4QhV4d4PcHaktDD2L3CNCVS10m-WD93uqwdysh9fFLYZZLYls-tlh0FLyHPLS8DPMpXyj03zYIQ7a-LI8iu1LtYubF1Fnxo96KHDKoe21On0HioII2K0dwTY5qDkQxQw5NIyqVSCV8MHwHXPXDkA9YiLMM5ix-0zwOBrsyqVAtNTVKAcqSjHUedGHJNO1FsDSaczoIS06DnFkMKFXiMOsUX3lT89YWRR5bTccVtgRyRGYCcDERXAhXNo0GGFk4GUWVcTkJoQjmn55QVZUlGyLA9sJDozEJJs49bcJNOJd9MKhtny2u1iEk79I715NQ_VYH_h7ayR9-6-usFkriV4n3wR5wktRuGGzMx91aguUgsqDYjjpoB9Y9qsJNMcWx_u_7F7SmlNo1o1sbHuTXYi4Dv0dOOmxYA7_AnhyFCxAJUv0ZS9ZIF74Vk-Q0zm9cgbvFQw4A65BlhrMhguf_9NSB0qEU60thkfPV6XHGRM71JjGDZI0_o9IWgVjPrTs083mhg-kD6TV79YdmiM25-jzzWxGpcPH8yaBzVfQ7aLPtl3oAbH_a5Q4xXoAhCOMX1DzINIhTjTNbdsnIb-UVl0WGJQ6sXt5HhOfC3ASL0fnbK5oygKFZwbNcguegCqdh217YQcUwzzXp5RQfZ-TgNPdilVm8QrTDhJkoPiQmpyassxvftsdAqISA5MVGlC5WYlRpK6kRmWaqmGgJHJFXHbI81kQYOXPROCT7hRqyutEvowiEabR6yUTlwFvxpP-5kixuTX68V1UHa60LrW6X0X33RaRZcvtRb52w8XEfPa2dpzHpYNGHnZSAlkHwG8l2PxpwIww8e0UVdX3XZnogzDMx79rh4UnbG37NI1OetJQsZqJpp34&sig=Cg0ArKJSzHGs8XdnfX_o&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9wcmltZXZpZGVvLmNvbQ&urlfix=1&adurl=https://www.primevideo.com/detail/amzn1.dv.gti.bc42eab9-8748-4906-929c-6f32af8f388d/%3Fref_%3Ddvm_pdd_rtbdv360_abvs1_prl_st_c3_na%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D24043473748
+                - img "Advertisement" [ref=f6e5]
+              - generic [ref=f6e6]:
+                - generic:
+                  - img [ref=f6e10] [cursor=pointer]
+                  - button [ref=f6e12] [cursor=pointer]:
+                    - img [ref=f6e13]
+  - contentinfo [ref=e1179]:
+    - generic [ref=e1184]:
+      - heading [level=4] [ref=e1185]: Practice Test Automation WebSite for Web UI and Rest API
+      - paragraph [ref=e1186]:
+        - text: "Version: e64cd80e | Copyright"
+        - link [ref=e1187] [cursor=pointer]:
+          - /url: https://expandtesting.com/
+          - text: Expand Testing
+        - text: "2026"
+  - img [ref=e1189] [cursor=pointer]
+  - insertion [ref=e1191]:
+    - iframe [ref=e1194]:
+      - generic [ref=f20e3]:
+        - button [ref=f20e4]:
+          - img [ref=f20e5]
+        - generic [ref=f20e7]:
+          - generic [ref=f20e9]:
+            - generic [ref=f20e13]:
+              - generic:
+                - generic:
+                  - generic:
+                    - button "Pause video":
+                      - img
+              - button "Unmute video" [ref=f20e15] [cursor=pointer]
+            - button "Replay" [ref=f20e23]:
+              - img [ref=f20e25] [cursor=pointer]
+            - img [ref=f20e30]
+          - button "Learn more" [ref=f20e37] [cursor=pointer]
+  - generic [ref=e1195]:
+    - generic [ref=e1196] [cursor=pointer]:
+      - img [ref=e1198]
+      - link [ref=e1200]: API Integration Solutions
+    - button [ref=e1201]
+```
+
+# Test source
+
+```ts
+  1  | import {test, expect} from '@playwright/test'
+  2  | import { removeAd } from './manageAdd';
+  3  | 
+  4  | test('test sliders', async ({page})=>{
+  5  | 
+  6  |     await page.goto('https://practice.expandtesting.com/')
+  7  |     console.log(await page.title());
+  8  | 
+  9  |     await page.locator('//a[@href="/horizontal-slider" and text()="Try it out"]').click();
+  10 | 
+  11 |     await removeAd(page);
+  12 | 
+> 13 |     await expect(page.getByText('Horizontal Slider page for Automation Testing Practice')).toBeVisible();
+     |                                                                                            ^ Error: expect(locator).toBeVisible() failed
+  14 | 
+  15 |     const slider = page.locator('input[type="range"]');
+  16 | 
+  17 |     const initialValue=0;
+  18 |     const valueExpected="3";
+  19 |     const step=0.5;
+  20 | 
+  21 |     const num_of_steps_needed = valueExpected/step;
+  22 | 
+  23 |     console.log('value before slider movement: '+initialValue)
+  24 | 
+  25 |     await slider.focus();
+  26 | 
+  27 |     for(let i=0;i<num_of_steps_needed;i++){
+  28 |        await slider.press('ArrowRight'); 
+  29 |     }
+  30 | 
+  31 |     const value_after_slider=await page.locator('span#range').innerText();
+  32 |     console.log('value after slider movement: '+value_after_slider);
+  33 |     expect(value_after_slider).toBe(valueExpected);
+  34 | 
+  35 |   
+  36 | })
+```

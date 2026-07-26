@@ -1,0 +1,3 @@
+Automation Testing Practice Website for QA and Developers | UI and API
+Text visible before hover: false
+Text visible after hover: true

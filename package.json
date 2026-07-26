@@ -1,0 +1,28 @@
+{
+  "name": "automationpomframework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clean:allure":"npx rimraf automation-allure-results automation-test-report",
+    "test:chrome": "npx playwright test tests/eCommerceWebSite --project=Chromium",
+    "test:firefox": "npx playwright test tests/eCommerceWebSite --project=Firefox",
+    "allure:generate":"npx allure generate automation-allure-results --clean -o automation-test-report",
+    "allure:open":"npx allure open automation-test-report",
+    "test:all":"npm run clean:allure && npm run test:chrome && npm run test:firefox && npm run allure:generate && npm run allure:open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "allure-commandline": "^2.43.0",
+    "allure-playwright": "^3.10.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "rimraf": "^6.1.3"
+  }
+}

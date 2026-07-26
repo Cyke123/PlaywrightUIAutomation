@@ -1,0 +1,4 @@
+Automation Testing Practice Website for QA and Developers | UI and API
+6
+value before slider movement: 0
+value after slider movement: 0.5

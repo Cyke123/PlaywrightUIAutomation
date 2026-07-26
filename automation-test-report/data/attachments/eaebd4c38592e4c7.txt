@@ -1,0 +1,5 @@
+Login Page: Swag Labs
+Below item has the hightest price
+=================================
+Item name: Sauce Labs Fleece Jacket
+Item price: $49.99
