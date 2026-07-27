@@ -38,6 +38,9 @@ pipeline {
             post {
                 always {
                     publishHTML([
+                    allowMissing: true,
+                    alwaysLinkToLastBuild: true,
+                    keepAll: false,    
                     reportDir: 'automation-test-report',
                     reportFiles: 'report.html',
                     reportName: 'Playwright Test Report'
