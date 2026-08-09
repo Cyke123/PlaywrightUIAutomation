@@ -1,3 +1,0 @@
-Automation Testing Practice Website for QA and Developers | UI and API
-Num of records before scrolling: 1
-Num of records afters scrolling: 2

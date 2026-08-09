@@ -1,4 +1,0 @@
-Automation Testing Practice Website for QA and Developers | UI and API
-0.1960521483077049
-string
-random number generated
