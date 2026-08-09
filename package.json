@@ -10,7 +10,8 @@
     "allure:generate":"npx allure generate automation-allure-results --clean -o automation-test-report",
     "allure:open":"npx allure open automation-test-report",
     "test:all-open-report":"npm run clean:allure && npm run test:chrome && npm run test:firefox && npm run allure:generate && npm run allure:open",
-    "test:all":"npm run clean:allure && npm run test:chrome && npm run test:firefox && npm run allure:generate"
+    "test:all":"npm run clean:allure && npm run test:chrome && npm run test:firefox && npm run allure:generate",
+    "test:all-chromium":"npm run clean:allure && npm run test:chrome && npm run allure:generate"
   },
   "keywords": [],
   "author": "",
