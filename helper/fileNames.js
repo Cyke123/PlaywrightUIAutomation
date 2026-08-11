@@ -4,5 +4,6 @@ export const SCREENSHOT_FILE_NAMES={
     "LOGIN_FAILURE":"loginFailureTest",
     "ADD_TO_CART":"addToCartTest",
     "SORT_ITEMS":"sortItemsByCart",
-    "LOGOUT":"logoutTest"
+    "LOGOUT":"logoutTest",
+    "COMPLETE_PURCHASE":"confirmPurchaseTest"
 }

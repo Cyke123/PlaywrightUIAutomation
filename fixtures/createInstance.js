@@ -3,6 +3,7 @@ import {LoginPage} from '../pages/loginPage.js'
 import {ProductsPage} from '../pages/productsPage.js'
 import {CartsPage} from '../pages/cartsPage.js'
 import {ProductPage} from '../pages/productPage.js'
+import {CheckoutPage} from '../pages/checkoutPage.js'
 import {configData} from '../helper/readConfig.js'
 
 export const test = base.extend({
@@ -22,6 +23,10 @@ export const test = base.extend({
     cartPage: async({page},use)=>{
         const cartPage = new CartsPage(page);
         await use(cartPage);
+    },
+    checkoutPage: async({page},use)=>{
+        const checkoutPage = new CheckoutPage(page);
+        await use(checkoutPage);
     }
  })
 
