@@ -1,0 +1,2 @@
+BMI Calculator example page for Automation Testing Practice
+Message: Your BMI is 17.5 kg/m2 (Mild Thinness)
