@@ -1,0 +1,61 @@
+Notes React Application for Automation Testing Practice
+[
+  'My new note\n' +
+    '\n' +
+    'This is just a dummy note text. There is no purpose\n' +
+    'of this text\n' +
+    '\n' +
+    '\n' +
+    'September 5, 2026 at 16:26:45\n' +
+    '\n' +
+    'ViewEditDelete',
+  'w3e3e3e3\n' +
+    '\n' +
+    'sssssssssssss34343434343s\n' +
+    '\n' +
+    '\n' +
+    'September 5, 2026 at 15:23:46\n' +
+    '\n' +
+    'ViewEditDelete',
+  'sss4444\n\newew\n\n\nSeptember 5, 2026 at 15:23:18\n\nViewEditDelete'
+]
+[
+  'My new note\n' +
+    '\n' +
+    'This is just a dummy note text. There is no purpose\n' +
+    'of this text\n' +
+    '\n' +
+    '\n' +
+    'September 5, 2026 at 16:26:45\n' +
+    '\n' +
+    'ViewEditDelete',
+  'w3e3e3e3\n' +
+    '\n' +
+    'sssssssssssss34343434343s\n' +
+    '\n' +
+    '\n' +
+    'September 5, 2026 at 15:23:46\n' +
+    '\n' +
+    'ViewEditDelete',
+  'sss4444\n\newew\n\n\nSeptember 5, 2026 at 15:23:18\n\nViewEditDelete'
+]
+[
+  'My new note\n' +
+    '\n' +
+    'This is just a dummy note text. There is no purpose\n' +
+    'of this text\n' +
+    '\n' +
+    '\n' +
+    'September 5, 2026 at 16:26:45\n' +
+    '\n' +
+    'ViewEditDelete',
+  'w3e3e3e3\n' +
+    '\n' +
+    'sssssssssssss34343434343s\n' +
+    '\n' +
+    '\n' +
+    'September 5, 2026 at 15:23:46\n' +
+    '\n' +
+    'ViewEditDelete',
+  'sss4444\n\newew\n\n\nSeptember 5, 2026 at 15:23:18\n\nViewEditDelete'
+]
